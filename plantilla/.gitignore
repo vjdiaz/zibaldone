@@ -1,0 +1,13 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores y arneses: configuración personal
+*.swp
+.idea/
+.claude/settings.local.json
+
+# Credenciales
+.env
+.env.*
+!.env.example
